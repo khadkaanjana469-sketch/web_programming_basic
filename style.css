@@ -1,0 +1,29 @@
+/* heading color change */
+h1 {
+color: antiquewhite;
+background-color: rgb(140, 127, 255);
+}
+
+/* Paragraph color changing */
+p {
+color: hotpink;
+}
+
+h2 {
+color: crimson;
+}
+
+p {
+color: burlywood;
+}
+
+h3 {
+color: darkcyan;
+}
+
+p {
+color: cornflowerblue;
+}
+
+
+
